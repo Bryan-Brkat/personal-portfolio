@@ -72,19 +72,6 @@ Personal projects that I've worked on. For each project, I've included a brief d
 - **Apps/Software used:** PowerBI & Excel 
 
 
-## 3) Google AI Studio: Knowledge Graph & Excel - Coming Soon 
-
-**Description:** An app built with Google AI Studio to enhance CRM tools through improved visuals and interactivity.
-- **Coding Language used:** TypeScript & HTML
-- **Apps/Software used:** Google AI Studio & Excel
-
-## 4) Personal App: Stock Fundamental Analysis - Coming Soon 
-
-**Description:** An app built with Visual Studio Code to conduct personal fundamental analysis on stocks.
-- **Coding Language used:** HTML, CSS, JavaScript & Python
-- **Apps/Software used:** Visual Studio Code & Excel
-
-
 <h1 style="border-bottom: 2px solid #333; padding-bottom: 10px;">University Projects</h1>
 ## 1) RStudio: Regression Analysis on Coronary Heart Disease
 
