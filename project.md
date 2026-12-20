@@ -6,7 +6,19 @@ title: Project
 <h1 style="border-bottom: 2px solid #333; padding-bottom: 10px;">Venture Projects</h1>
 Prototypes/Startup ideas that I've worked on. For each idea, I've included a brief description, coding language used, apps/software used and links to view the prototype.
 
-## 1) SwapMou: Peer-to-peer Skill Exchange Platform
+## 1) Nexus: My AI Agent City
+
+<div style="text-align: center; margin-bottom: 20px;">
+  <a href="https://bryan-brkat.github.io/NEXUS_AI_AGENT_CITY/"><img src="{{ site.baseurl }}/Nexus_City.jpg" alt="Nexus home screen: a night-time city where each district is a team of AI agents" style="width: 100%; max-width: 640px; border-radius: 8px;"></a>
+</div>
+
+**Description:** Nexus is my personal AI mission control: a team of AI agents in five workstreams (paper trading, social media, networking, upskilling and job applications) that work around the clock and ask for my approval before anything important. The demo shows it as a living city, with sample data.
+- **Coding Language used:** Python, JavaScript, HTML, CSS, SQL
+- **Apps/Software used:** Claude (Anthropic API), Slack, Alpaca, FFmpeg, Tailscale, GitHub Pages
+- **[View Prototype](https://bryan-brkat.github.io/NEXUS_AI_AGENT_CITY/)**
+- **[View Source Code](https://github.com/Bryan-Brkat/NEXUS_AI_AGENT_CITY)**
+
+## 2) SwapMou: Peer-to-peer Skill Exchange Platform
 
 <div style="text-align: center; margin-bottom: 20px;">
   <img src="{{ site.baseurl }}/Skill_Swap_Cropped.png" alt="SwapMou Platform" style="width: 300px; border-radius: 8px;">
