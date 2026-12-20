@@ -16,7 +16,6 @@ Prototypes/Startup ideas that I've worked on. For each idea, I've included a bri
 - **Coding Language used:** Python, JavaScript, HTML, CSS, SQL
 - **Apps/Software used:** Claude (Anthropic API), Slack, Alpaca, FFmpeg, Tailscale, GitHub Pages
 - **[View Prototype](https://bryan-brkat.github.io/NEXUS_AI_AGENT_CITY/)**
-- **[View Source Code](https://github.com/Bryan-Brkat/NEXUS_AI_AGENT_CITY)**
 
 ## 2) SwapMou: Peer-to-peer Skill Exchange Platform
 
